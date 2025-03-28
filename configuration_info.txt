@@ -1,0 +1,5 @@
+hadoop : hadoop-2.7.0.tar.gz
+derby : 10.14.2.0
+Java : 8
+Hive : apache-hive-2.1.0-bin.tar.gz
+trino : 417
